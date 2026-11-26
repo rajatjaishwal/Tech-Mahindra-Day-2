@@ -1,0 +1,2 @@
+# No third-party packages. All imports come from the Python standard library.
+# Reproduction interpreter: CPython 3.12.14 (see .python-version).
